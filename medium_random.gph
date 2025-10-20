@@ -1,0 +1,12 @@
+color,chlorides
+color,sulphates
+color,quality
+fixedacidity,sulphates
+volatileacidity,sulphates
+volatileacidity,alcohol
+citricacid,chlorides
+citricacid,pH
+chlorides,pH
+chlorides,alcohol
+freesulfurdioxide,pH
+density,alcohol

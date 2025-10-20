@@ -1,0 +1,92 @@
+{
+  "greedy_large": {
+    "algorithm": "greedy",
+    "dataset": "large",
+    "edges": 10,
+    "runtime_minutes": 0.7478924036026001,
+    "runtime_seconds": 44.873544216156006,
+    "score": -459731.2969774326,
+    "timestamp": "2025-10-20 12:24:56"
+  },
+  "k2-multi-greedy_large": {
+    "algorithm": "k2-multi-greedy",
+    "dataset": "large",
+    "edges": 139,
+    "runtime_minutes": 14.401412717501323,
+    "runtime_seconds": 864.0847630500793,
+    "score": -421054.00646896753,
+    "timestamp": "2025-10-20 12:22:14"
+  },
+  "k2-multi-greedy_medium": {
+    "algorithm": "k2-multi-greedy",
+    "dataset": "medium",
+    "edges": 29,
+    "runtime_minutes": 1.5390410502751668,
+    "runtime_seconds": 92.34246301651001,
+    "score": -96429.66711943466,
+    "timestamp": "2025-10-20 14:31:41"
+  },
+  "k2-multi-local_large": {
+    "algorithm": "k2-multi-local",
+    "dataset": "large",
+    "edges": 179,
+    "runtime_minutes": 2.948141880830129,
+    "runtime_seconds": 176.88851284980774,
+    "score": -412189.8532780646,
+    "timestamp": "2025-10-20 12:01:45"
+  },
+  "k2-multi-sa_large": {
+    "algorithm": "k2-multi-sa",
+    "dataset": "large",
+    "edges": 180,
+    "runtime_minutes": 3.9493828137715656,
+    "runtime_seconds": 236.96296882629395,
+    "score": -410569.28295752226,
+    "timestamp": "2025-10-20 12:24:21"
+  },
+  "k2-multi_large": {
+    "algorithm": "k2-multi",
+    "dataset": "large",
+    "edges": 130,
+    "runtime_minutes": 5.923843133449554,
+    "runtime_seconds": 355.43058800697327,
+    "score": -427893.5432962379,
+    "timestamp": "2025-10-20 11:56:27"
+  },
+  "k2_large": {
+    "algorithm": "k2",
+    "dataset": "large",
+    "edges": 130,
+    "runtime_minutes": 1.5654845833778381,
+    "runtime_seconds": 93.92907500267029,
+    "score": -427893.5432962379,
+    "timestamp": "2025-10-20 11:51:49"
+  },
+  "local_large": {
+    "algorithm": "local",
+    "dataset": "large",
+    "edges": 88,
+    "runtime_minutes": 0.09576098124186198,
+    "runtime_seconds": 5.745658874511719,
+    "score": -453869.5817986868,
+    "timestamp": "2025-10-20 11:45:58"
+  },
+  "random_large": {
+    "algorithm": "random",
+    "dataset": "large",
+    "edges": 71,
+    "runtime_minutes": 3.6652882893880205e-05,
+    "runtime_seconds": 0.0021991729736328125,
+    "score": -478614.2129494925,
+    "timestamp": "2025-10-20 14:05:10"
+  },
+  "simulated-annealing_large": {
+    "algorithm": "simulated-annealing",
+    "dataset": "large",
+    "edges": 153,
+    "runtime_minutes": 2.4057354807853697,
+    "runtime_seconds": 144.3441288471222,
+    "score": -436859.60934865795,
+    "timestamp": "2025-10-20 12:14:29"
+  }
+}

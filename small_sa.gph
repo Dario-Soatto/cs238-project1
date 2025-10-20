@@ -1,0 +1,15 @@
+age,sex
+portembarked,sex
+fare,numparentschildren
+fare,passengerclass
+numparentschildren,sex
+numparentschildren,age
+numparentschildren,numsiblings
+passengerclass,sex
+passengerclass,survived
+passengerclass,portembarked
+passengerclass,age
+sex,survived
+numsiblings,passengerclass
+numsiblings,age
+numsiblings,sex

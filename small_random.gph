@@ -1,0 +1,8 @@
+portembarked,numsiblings
+fare,passengerclass
+fare,sex
+fare,numsiblings
+fare,survived
+numparentschildren,sex
+numparentschildren,numsiblings
+passengerclass,sex

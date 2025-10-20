@@ -1,0 +1,24 @@
+strict digraph {
+age;
+portembarked;
+fare;
+numparentschildren;
+passengerclass;
+sex;
+numsiblings;
+survived;
+age -> sex;
+portembarked -> sex;
+fare -> passengerclass;
+numparentschildren -> age;
+numparentschildren -> sex;
+passengerclass -> survived;
+passengerclass -> age;
+passengerclass -> portembarked;
+passengerclass -> sex;
+sex -> survived;
+numsiblings -> numparentschildren;
+numsiblings -> passengerclass;
+numsiblings -> age;
+numsiblings -> sex;
+}

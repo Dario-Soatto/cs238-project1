@@ -1,0 +1,83 @@
+{
+  "greedy_small": {
+    "algorithm": "greedy",
+    "dataset": "small",
+    "edges": 14,
+    "runtime_minutes": 0.020233496030171712,
+    "runtime_seconds": 1.2140097618103027,
+    "score": -3794.8555977097994,
+    "timestamp": "2025-10-20 11:06:28"
+  },
+  "k2-multi-greedy_small": {
+    "algorithm": "k2-multi-greedy",
+    "dataset": "small",
+    "edges": 14,
+    "runtime_minutes": 0.036245179176330564,
+    "runtime_seconds": 2.174710750579834,
+    "score": -3801.0173694487257,
+    "timestamp": "2025-10-20 11:06:59"
+  },
+  "k2-multi-local_small": {
+    "algorithm": "k2-multi-local",
+    "dataset": "small",
+    "edges": 14,
+    "runtime_minutes": 0.12478201389312744,
+    "runtime_seconds": 7.4869208335876465,
+    "score": -3797.986602700996,
+    "timestamp": "2025-10-20 11:06:52"
+  },
+  "k2-multi-sa_small": {
+    "algorithm": "k2-multi-sa",
+    "dataset": "small",
+    "edges": 14,
+    "runtime_minutes": 0.13746473789215088,
+    "runtime_seconds": 8.247884273529053,
+    "score": -3798.7558845921344,
+    "timestamp": "2025-10-20 11:08:06"
+  },
+  "k2-multi_small": {
+    "algorithm": "k2-multi",
+    "dataset": "small",
+    "edges": 18,
+    "runtime_minutes": 0.010565451780954997,
+    "runtime_seconds": 0.6339271068572998,
+    "score": -3814.100696500567,
+    "timestamp": "2025-10-20 11:06:37"
+  },
+  "k2_small": {
+    "algorithm": "k2",
+    "dataset": "small",
+    "edges": 10,
+    "runtime_minutes": 0.0013701518376668294,
+    "runtime_seconds": 0.08220911026000977,
+    "score": -3835.679425212789,
+    "timestamp": "2025-10-20 11:06:01"
+  },
+  "local_small": {
+    "algorithm": "local",
+    "dataset": "small",
+    "edges": 15,
+    "runtime_minutes": 0.13610121806462605,
+    "runtime_seconds": 8.166073083877563,
+    "score": -3799.875280074094,
+    "timestamp": "2025-10-20 11:06:20"
+  },
+  "random_small": {
+    "algorithm": "random",
+    "dataset": "small",
+    "edges": 8,
+    "runtime_minutes": 4.049142201741537e-06,
+    "runtime_seconds": 0.0002429485321044922,
+    "score": -4108.364890062412,
+    "timestamp": "2025-10-20 11:05:48"
+  },
+  "simulated-annealing_small": {
+    "algorithm": "simulated-annealing",
+    "dataset": "small",
+    "edges": 15,
+    "runtime_minutes": 0.12160176833470662,
+    "runtime_seconds": 7.2961061000823975,
+    "score": -3795.9749931917595,
+    "timestamp": "2025-10-20 11:07:22"
+  }
+}
